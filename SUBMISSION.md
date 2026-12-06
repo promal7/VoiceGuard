@@ -3,7 +3,7 @@
 **Candidate Name:** Promal Sharma  
 **Institution:** Vellore Institute of Technology, Bhopal  | 23BCE10541
 **GitHub Repository Link:** https://github.com/promal7/VoiceGuard  
-**Target Commit Hash:** To be added after the repository is pushed.
+**Target Commit Hash:** 055d90daaa5b2a44ac5fc3740d79f2970e97ed50
 
 ## 1. Problem Definition
 
